@@ -3,9 +3,9 @@ node_modules/
 client/node_modules/
 
 # Environment variables
-.env
 
 # Build files
 build/
 dist/
 node_modules
+config.bat
